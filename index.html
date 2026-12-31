@@ -1,0 +1,25 @@
+﻿<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>솔루토이 | 3D Marquee</title>
+
+<link rel="stylesheet" href="marquee.css">
+<main aria-label="솔루토이 도서 표지 캐러셀"><div id="world"></div></main>
+<section>
+<h1>3D Marquee</h1>
+<p>A marquee of images that travel along a 3D path. Edit the path here and copy the prompt for your agent, or add it to your project and edit it there.</p>
+<button id="copy">Copy prompt</button> <button id="edit">Edit path</button>
+</section>
+<footer><a href="https://github.com/danielpetho/3d-path-carousel">GitHub</a>　Original by <a href="https://x.com/nonzeroexitcode">Daniel</a>　<a href="https://www.kyowonedu.com/KEP/PRD/KEPPrdCbAllSearch.jsp?prmAge=&amp;prmAtr=&amp;prmKwd=%EC%86%94%EB%A3%A8%ED%86%A0%EC%9D%B4">교원 솔루토이</a></footer>
+<svg hidden></svg>
+<aside hidden>
+<b>Path editor</b>
+<div id="ranges"></div>
+<label><input type="checkbox" id="follow" checked> Follow curve</label>
+<p>Drag points and handles. Select a point to adjust depth.</p>
+<button id="play">Pause</button> <button id="reset">Reset</button> <button id="done">Done</button>
+</aside>
+<script src="marquee.js"></script>
+</html>
+
