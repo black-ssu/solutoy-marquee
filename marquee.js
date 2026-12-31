@@ -197,7 +197,8 @@ function controls(){
 }
 function toggle(){
   editing=!editing; hover=null;
-  $('section').hidden=$('footer').hidden=editing;
+  $('section').hidden=editing;
+  if($('footer')) $('footer').hidden=editing;
   $('aside').hidden=!editing; svg.toggleAttribute('hidden',!editing);
   if(editing){controls();draw();}
 }
